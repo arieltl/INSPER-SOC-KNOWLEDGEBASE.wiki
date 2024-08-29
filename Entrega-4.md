@@ -26,4 +26,5 @@ Ao adicionar uma segunda maneira podem ocorrer dois problemas ao tentar executar
 3. Na seção **Linker memory Regions** verifique se as memórias foram reconhecidas, caso contrario clique em restore default.
 4. Na seção **Linker sections Regions** clique em restore defaults.
 5. Verifique se **apenas o .text** esta na memoria **ROM** (como na imagem abaixo), caso contrario altere manualmente mantendo apenas o .text  na ROM.
+![image](https://github.com/user-attachments/assets/fbaf73da-0ab3-4d38-89e3-e27b0a766f04)
 
