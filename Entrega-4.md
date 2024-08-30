@@ -1,8 +1,5 @@
-# Entrega 4
 
-
-
-## Problemas com RAM
+# Problemas com RAM
 
 Apesar do **instruction_master** e **data_master** serem barramentos diferentes o programa pode não rodar se o barramentos **s1** da OnChip Memory não estiver conectado a ambos barramentos.
 
