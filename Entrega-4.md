@@ -24,3 +24,18 @@ Ao adicionar uma segunda OnChip Memory, para separar RAM de ROM, pode ocorrer do
 5. Verifique se **apenas o .text** esta na memória **ROM** (como na imagem abaixo), caso contrario altere manualmente mantendo apenas o .text  na ROM.
 ![image](https://github.com/user-attachments/assets/fbaf73da-0ab3-4d38-89e3-e27b0a766f04)
 
+
+
+
+# Connection Error/ Java.lang.Exception
+
+## Solução
+1. No eclipse clique em Run > Run Configurations
+1. Va na aba Target Connection
+1. Scrolle para o lado e clique em Refresh Connections
+1. Clique em apply e depois em Run
+1. Caso não funcione feche o programador no quartus. Reinicie a placa e grave novamente. Em seguida repita os passos a partir do 1.
+
+
+![Screenshot from 2024-09-03 18-15-01](https://github.com/user-attachments/assets/047d3bb2-43ae-4d95-8119-57d0d2c18a0a)
+
