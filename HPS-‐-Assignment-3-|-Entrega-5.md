@@ -31,3 +31,14 @@ unset LD_LIBRARY_PATH
 ```
 
 Além disso é provável que a variável ARM_GCC não esteja definida. Procure o path para seu GCC_Linaro e use o mesmo path para a variável ARM_GCC. É extremamente provável, repito **EXTREMAMENTE PROVÁVEL**,  que o exemplo de path no site esteja errado. Portanto verifique que você esteja usando a versão baixada em sua maquina.
+
+3. Como deve ser a estrutura do diretório do overlay:
+
+```bash
+rootfs_overlay/
+├── etc/
+│   └── init.d/
+│       └── <Script do init.d>
+
+
+```
